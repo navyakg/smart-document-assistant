@@ -1,0 +1,6 @@
+# Ignore system and cache files
+AppData/
+__pycache__/
+*.pyc
+*.parc
+.env
